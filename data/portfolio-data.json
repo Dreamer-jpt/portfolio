@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "profile": {
+    "name": "Vishnuraj A",
+    "title": "B.Tech. Computer Science and Business Systems",
+    "college": "Thiagarajar College of Engineering",
+    "introduction": "Computer Science and Business Systems engineering student at Thiagarajar College of Engineering, Madurai, focused on Software Development, AI & Machine Learning, and Web Development.",
+    "photoUrl": "./assets/images/profile-photo.jpg",
+    "email": "a.vishnuraj0044@gmail.com",
+    "phone": "9789299835",
+    "location": "Madurai, Tamilnadu",
+    "githubUrl": "https://github.com/Dreamer-jpt",
+    "linkedinUrl": "https://www.linkedin.com/in/vishnu-raj-1937812a8/",
+    "isPublished": true
+  },
+  "about": {
+    "description": "B.Tech. Computer Science and Business Systems student at Thiagarajar College of Engineering, Madurai. Completed a Diploma at Tamilnadu Government Polytechnic College with 89.98% and gained practical software and web development experience across internships and academic projects.",
+    "interests": [
+      "Software Development",
+      "AI & Machine Learning",
+      "Web Development"
+    ],
+    "careerObjective": "Seeking software development and AI/web engineering opportunities to build reliable, user-focused applications while strengthening full-stack and problem-solving skills.",
+    "isPublished": true
+  },
+  "education": [
+    {
+      "id": "edu-tce-btech",
+      "college": "Thiagarajar College of Engineering",
+      "degree": "B.Tech.",
+      "department": "Computer Science and Business Systems",
+      "location": "Madurai, Tamilnadu",
+      "graduationYear": "Pursuing",
+      "scoreLabel": "CGPA",
+      "cgpa": "",
+      "displayOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "edu-tngptc-diploma",
+      "college": "Tamilnadu Government Polytechnic College",
+      "degree": "Diploma",
+      "department": "",
+      "location": "Madurai",
+      "graduationYear": "2022-2025",
+      "scoreLabel": "Percentage",
+      "cgpa": "89.98%",
+      "displayOrder": 2,
+      "isPublished": true
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-c",
+      "name": "C",
+      "category": "Programming Languages",
+      "proficiency": null,
+      "displayOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "skill-python",
+      "name": "Python",
+      "category": "Programming Languages",
+      "proficiency": null,
+      "displayOrder": 2,
+      "isPublished": true
+    },
+    {
+      "id": "skill-java",
+      "name": "Java",
+      "category": "Programming Languages",
+      "proficiency": null,
+      "displayOrder": 3,
+      "isPublished": true
+    },
+    {
+      "id": "skill-sql",
+      "name": "SQL",
+      "category": "Programming Languages",
+      "proficiency": null,
+      "displayOrder": 4,
+      "isPublished": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-autonomous-mobile",
+      "title": "Autonomous Mobile Project",
+      "projectType": "Academic Project",
+      "description": "Developed an Autonomous Mobile system using Raspberry Pi and Python for automated movement and navigation using sensor inputs. Contributed to Python programming, sensor interfacing, Raspberry Pi integration, and motor control for implementing autonomous functionality.",
+      "technologies": [
+        "Python",
+        "Raspberry Pi",
+        "Sensor Interfacing",
+        "Motor Control"
+      ],
+      "githubUrl": "",
+      "liveDemoUrl": "",
+      "thumbnailUrl": "",
+      "featured": true,
+      "displayOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "proj-fraud-risk",
+      "title": "AI-Based Fraud Risk Analyzer",
+      "projectType": "Academic Project",
+      "description": "Developed an AI-based Fraud Risk Analyzer using Python, Streamlit, and a Hugging Face Llama model to identify potential fraud risks in uploaded documents. Implemented a reference-based analysis system using five fraud documents to generate risk levels and practical recommendations.",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "Hugging Face Llama"
+      ],
+      "githubUrl": "",
+      "liveDemoUrl": "",
+      "thumbnailUrl": "",
+      "featured": true,
+      "displayOrder": 2,
+      "isPublished": true
+    }
+  ],
+  "internships": [
+    {
+      "id": "intern-marlion",
+      "companyName": "Marlion Technologies Pvt Ltd",
+      "role": "Student Intern",
+      "location": "Madurai",
+      "duration": "June 2026",
+      "responsibilities": "Worked on software development projects, gaining hands-on experience in application development, testing, and debugging. Contributed to project implementation while developing practical programming and problem-solving skills.",
+      "technologies": [],
+      "displayOrder": 1,
+      "isPublished": true
+    },
+    {
+      "id": "intern-rail-infotech",
+      "companyName": "RAIL INFOTECH SERVICES",
+      "role": "Student Intern",
+      "location": "Madurai",
+      "duration": "June 2024",
+      "responsibilities": "Worked as a Software Development Intern at RAIL INFOTECH SERVICES, developing and maintaining web applications using C# and .NET. Contributed to website development, coding, debugging, and implementing application features as part of the development team.",
+      "technologies": [
+        "C#",
+        ".NET"
+      ],
+      "displayOrder": 2,
+      "isPublished": true
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-ust-python",
+      "name": "Create Your First Python Program",
+      "issuingOrganization": "UST - Coursera",
+      "issueDate": "",
+      "credentialUrl": "",
+      "fileUrl": "",
+      "fileMimeType": "",
+      "displayOrder": 1,
+      "isPublished": true
+    }
+  ],
+  "resume": {
+    "fileName": "Vishnuraj_A_Resume.pdf",
+    "fileUrl": "./assets/resume/Vishnuraj_A_Resume.pdf",
+    "uploadedAt": "2026-12-11T05:00:00.000Z"
+  },
+  "settings": {
+    "siteTitle": "Vishnuraj A | Portfolio",
+    "logoUrl": "",
+    "faviconUrl": "",
+    "accentColor": "#3b82f6",
+    "accentSecondary": "#8b5cf6",
+    "socialLinks": {
+      "github": "https://github.com/Dreamer-jpt",
+      "linkedin": "https://www.linkedin.com/in/vishnu-raj-1937812a8/",
+      "twitter": "",
+      "email": "a.vishnuraj0044@gmail.com"
+    },
+    "footerText": "Vishnuraj A • B.Tech. CSBS Portfolio",
+    "visibleSections": {
+      "hero": true,
+      "about": true,
+      "education": true,
+      "skills": true,
+      "projects": true,
+      "internships": true,
+      "certifications": true,
+      "contact": true
+    },
+    "portfolioPublished": true,
+    "lastUpdated": "2026-12-11T05:00:00.000Z"
+  }
+}
